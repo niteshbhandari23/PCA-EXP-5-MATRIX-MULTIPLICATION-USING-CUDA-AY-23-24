@@ -1,7 +1,7 @@
 # PCA-EXP-5-MATRIX-MULTIPLICATION-USING-CUDA-AY-23-24
 <h3>Name : Nitesh Bhandari K</h3>
-<h3>ENTER YOUR REGISTER NO: 212225230314</h3>
-<h3>EX. NO: 03</h3>
+<h3>ENTER YOUR REGISTER NO: 212225230101</h3>
+<h3>EX. NO: 05</h3>
 <h3>DATE: 02.12.2026</h3>
 <h1> <align=center> MATRIX MULTIPLICATION USING CUDA </h3>
   Implement Matrix Multiplication using GPU.</h3>
